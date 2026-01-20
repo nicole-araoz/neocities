@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>nicoles blogo — Página de inicio</title>
+
+  <style>
+    /* Fondo solicitado */
+    body {
+      margin: 0;
+      font-family: "Trebuchet MS", Arial, sans-serif;
+      background-image: url('http://dl10.glitter-graphics.net/pub/606/606510owdrzz0hk8.gif');
+      background-attachment: fixed;
+      background-repeat: repeat;
+      color: #222;
+    }
+
+    /* Contenedor central */
+    .site {
+      max-width: 1100px;
+      margin: 24px auto;
+      padding: 0 14px;
+    }
+
+    /* BANNER: aquí se muestra tu PNG artesanal como portada */
+    .banner-wrap {
+      position: relative;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+      border: 6px solid rgba(255,255,255,0.6);
+    }
+
+    .banner {
+      width: 100%;
+      height: 260px; /* ajustar a gusto */
+      background-image: url('Banner vlog.png'); /* <-- SUSTITUYE AQUI con la URL de la PNG que subas a Neocities */
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      position: relative;
+    }
+
+    /* Título animado con brillantina (los GIFs individuales) */
+    .glitter-title {
+      position: absolute;
+      left: 18px;
+      top: 18px;
+      z-index: 30;
+      display: inline-block;
+      background: rgba(255,255,255,0.0); /* transparente para que la imagen se vea */
+      padding: 4px;
+      border-radius: 6px;
+    }
+    /* Ajustes para que el título no se corte en pantallas pequeñas */
+    @media (max-width: 540px){
+      .glitter-title { transform: scale(0.85); transform-origin: left top; }
+      .banner { height: 200px; }
+    }
+
+    /* BARRA DE HEADLINER (ticker) justo debajo del banner */
+    .ticker-wrap {
+      margin-top: 10px;
+      overflow: hidden;
+      border-radius: 10px;
+      background: rgba(255,255,255,0.92);
+      border: 1px solid rgba(200,180,190,0.25);
+      box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+      height: 40px;
+      display: flex;
+      align-items: center;
+      padding: 0 12px;
+    }
+
+    .ticker {
+      width: 100%;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .ticker-track {
+      display: inline-block;
+      white-space: nowrap;
+      will-change: transform;
+      animation: ticker var(--ticker-duration, 22s) linear infinite;
+      font-size: 15px;
+      color: #6b2d4a;
+    }
+
+    /* Duplicamos el contenido en HTML (ver ejemplo abajo) para efecto continuo */
+    @keyframes ticker {
+      from { transform: translateX(0%); }
+      to   { transform: translateX(-50%); } /* -50% porque replicamos el contenido una vez */
+    }
+
+    /* CONTENIDO PRINCIPAL: 3 columnas superpuestas al fondo */
+    .content {
+      display: grid;
+      grid-template-columns: 220px 1fr 220px;
+      gap: 18px;
+      margin-top: 18px;
+      background: rgba(255,255,255,0.88);
+      padding: 16px;
+      border-radius: 12px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+      border: 1px solid rgba(200,200,200,0.25);
+    }
+
+    .panel {
+      background: rgba(255,255,255,0.95);
+      padding: 12px;
+      border-radius: 8px;
+      border: 1px solid rgba(200,180,180,0.3);
+      min-height: 260px;
+      overflow: auto;
+    }
+
+    .index-list { list-style: none; padding: 0; margin: 0; }
+    .index-list li { margin: 6px 0; padding: 6px 8px; border-radius: 6px; background: linear-gradient(#f7fbf7,#eef9ee); }
+    .index-list a { color:#2b4a3a; text-decoration:none; }
+
+    .main h1 { margin: 0 0 8px 0; font-size: 20px; color: #a83a68; }
+    .intro { background: rgba(248,236,250,0.9); padding: 10px; border-radius: 8px; margin-bottom: 12px; }
+
+    .personal { display:flex; gap:12px; align-items:flex-start; }
+    .personal .photo { min-width:120px; max-width:140px; height:100px; border-radius:8px; overflow:hidden; }
+    .personal .photo img { width:100%; height:100%; object-fit:cover; display:block; }
+
+    .song audio { width:100%; margin-top:8px; }
+
+    .footer-note { grid-column: 1 / -1; text-align:center; font-size:13px; color:#6b6b6b; margin-top:10px; }
+
+    @media (max-width: 820px){
+      .content { grid-template-columns: 1fr; padding: 12px; }
+      .banner { height: 200px; }
+      .glitter-title { left: 10px; top: 10px; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="site">
+
+    <!-- BANNER con tu PNG -->
+    <div class="banner-wrap">
+      <div class="banner" role="img" aria-label="Banner principal - sustituir por tu PNG artesanal">
+        <!-- Título animado con brillantina (inserté exactamente el HTML de GIFs que indicaste) -->
+        <div class="glitter-title" aria-hidden="false">
+          <a href="https://www.glitter-graphics.com/myspace/text_generator.php" target="_blank" rel="noopener noreferrer">
+            <img src="https://text.glitter-graphics.net/sblue/n.gif" border="0" alt="n">
+            <img src="https://text.glitter-graphics.net/sblue/i.gif" border="0" alt="i">
+            <img src="https://text.glitter-graphics.net/sblue/c.gif" border="0" alt="c">
+            <img src="https://text.glitter-graphics.net/sblue/o.gif" border="0" alt="o">
+            <img src="https://text.glitter-graphics.net/sblue/l.gif" border="0" alt="l">
+            <img src="https://text.glitter-graphics.net/sblue/e.gif" border="0" alt="e">
+            <img src="https://text.glitter-graphics.net/sblue/s.gif" border="0" alt="s">
+            <img src="https://dl3.glitter-graphics.net/empty.gif" width="20" border="0" alt="">
+            <img src="https://text.glitter-graphics.net/sblue/b.gif" border="0" alt="b">
+            <img src="https://text.glitter-graphics.net/sblue/l.gif" border="0" alt="l">
+            <img src="https://text.glitter-graphics.net/sblue/o.gif" border="0" alt="o">
+            <img src="https://text.glitter-graphics.net/sblue/g.gif" border="0" alt="g">
+            <img src="https://text.glitter-graphics.net/sblue/o.gif" border="0" alt="o">
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- BARRA HEADLINER / TICKER -->
+    <div class="ticker-wrap" aria-label="Barra de titulares en movimiento">
+      <div class="ticker" role="marquee" aria-live="polite">
+        <!-- Repite los titulares dentro para crear un loop continuo. Ajusta el texto y la velocidad CSS (--ticker-duration). -->
+        <div class="ticker-track" style="--ticker-duration: 24s;">
+          <span style="padding-right:80px;">Titular 1: ¡Nueva entrada hoy sobre arte y collage! • Titular 2: Próximo video: paseo por la ciudad • Titular 3: Compartí una playlist nueva para el fin de semana • </span>
+          <span style="padding-right:80px;">Titular 1: ¡Nueva entrada hoy sobre arte y collage! • Titular 2: Próximo video: paseo por la ciudad • Titular 3: Compartí una playlist nueva para el fin de semana • </span>
+        </div>
+      </div>
+    </div>
+
+    <!-- CONTENIDO PRINCIPAL: 3 columnas (idéntico a la estructura solicitada) -->
+    <div class="content" role="main">
+
+      <aside class="panel sidebar-left" aria-label="Índice del sitio">
+        <h3>Índice</h3>
+        <ul class="index-list">
+          <li><a href="#bienvenida">Bienvenida</a></li>
+          <li><a href="#presentacion">Presentación</a></li>
+          <li><a href="#entradas">Entradas</a></li>
+          <li><a href="#galeria">Galería</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </aside>
+
+      <main class="panel main" aria-label="Contenido principal">
+        <h1 id="bienvenida">¡Bienvenida(o) a mi blog!</h1>
+        <div class="intro">Bienvenida a "nicoles blogo". Aquí comparto entradas, fotos y pensamientos. Reemplaza las imágenes y el audio por tus archivos subidos a Neocities.</div>
+
+        <section id="presentacion" class="personal" aria-label="presentación personal">
+          <div class="photo">
+            <img src="https://placehold.co/320x240/f7e6f0/8a4a6a.png?text=Tu+Foto" alt="Foto personal (reemplazar)">
+          </div>
+          <div class="bio">
+            <strong>Nombre:</strong> Nicole<br>
+            <strong>Sobre mí:</strong> Soy creadora de collage y hago este vlog para compartir mis ideas, música y reflexiones.
+          </div>
+        </section>
+
+        <section id="entradas" style="margin-top:12px;">
+          <h3 style="margin:0 0 8px 0;color:#8a3a5a;">Entrada de ejemplo</h3>
+          <p style="margin:0;font-size:14px;line-height:1.45;">
+            Aquí irán tus entradas. Usa títulos y subtítulos, y sube imágenes a Neocities para enlazarlas directamente.
+          </p>
+        </section>
+      </main>
+
+      <aside class="panel sidebar-right song" aria-label="Canción del día y reflecciones">
+        <h3>Canción del día</h3>
+        <div style="background:linear-gradient(#fffefe,#fff5f8);padding:8px;border-radius:8px;">
+          <strong>Título:</strong> Nombre de la canción<br>
+          <strong>Artista:</strong> Artista
+          <audio controls preload="none">
+            <source src="https://example.com/tu-cancion.mp3" type="audio/mpeg">
+            Tu navegador no soporta audio.
+          </audio>
+        </div>
+
+        <hr style="margin:12px 0;border:none;border-top:1px solid rgba(180,180,180,0.12)">
+
+        <h3>Reflexión</h3>
+        <div style="font-size:14px;line-height:1.45;">
+          Hoy pienso en... (escribe una reflexión breve).
+        </div>
+      </aside>
+
+      <div class="footer-note">© 2026 nicoles blogo — Diseño retro / glitter</div>
+    </div>
+  </div>
+
+  <!-- CONSEJOS RÁPIDOS -->
+  <!--
+    1) SUSTITUIR la URL en .banner (REEMPLAZA_POR_URL_DE_TU_IMAGEN.png) por la URL de tu PNG que subas a Neocities.
+    2) El título brillante ya usa los GIFs que pegaste; si quieres que el título esté centrado en vez de a la izquierda, dime y lo muevo.
+    3) Para cambiar la velocidad del ticker, edita --ticker-duration en el elemento .ticker-track (ej: 30s = más lento, 12s = más rápido).
+    4) Si quieres que el ticker sea accesible a lector de pantallas, podemos añadir controles para pausar/reanudar (hago el ejemplo si lo deseas).
+  -->
+
+</body>
+</html>
